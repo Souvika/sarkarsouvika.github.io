@@ -1,0 +1,103 @@
+cv:
+  name: Souvika Sarkar
+  label: Assistant Professor, School of Computing, Wichita State University
+  email: souvikasarkar@gmail.com
+  location: Wichita, Kansas
+  image: ""
+  summary: AI researcher working at the intersection of Natural Language Processing, Information Retrieval and security.
+
+  social_networks:
+    - network: LinkedIn
+      username: souvika
+
+  sections:
+    Education:
+      - institution: Auburn University
+        location: Alabama, USA
+        area: Computer Science and Software Engineering
+        studyType: Ph.D.
+        start_date: 2019-08
+        end_date: 2024-07
+        highlights:
+          - "Advisor: Prof. Shubhra Kanti Karmaker. Committee: Prof. Anh Nguyen, Prof. Gerry Dozier, Prof. Asish Gupta"
+          - "Thesis: Zero-Shot Multi-Label Topic Inference"
+
+      - institution: Jadavpur University
+        location: West Bengal, India
+        area: Software Engineering
+        studyType: M.E.
+        start_date: 2015-06
+        end_date: 2018-12
+
+      - institution: Maulana Abul Kalam Azad University of Technology
+        location: West Bengal, India
+        area: Computer Science and Engineering
+        studyType: B.Tech.
+        start_date: 2007-06
+        end_date: 2011-07
+
+    Experience:
+      - company: Wichita State University
+        position: Assistant Professor, School of Computing
+        location: Kansas, USA
+        start_date: 2024-08
+        end_date: present
+        highlights:
+          - Founded the Accessible AI (A²I) Lab (LLM evaluation, knowledge-grounded and agentic AI, AI for security, security of AI systems).
+          - "Courses: Natural Language Processing, Information Retrieval, Artificial Intelligence, Data Structures, Machine Learning."
+
+      - company: Auburn University
+        position: Graduate Teaching and Research Assistant
+        location: Alabama, USA
+        start_date: 2019-08
+        end_date: 2024-07
+
+      - company: Tata Consultancy Services
+        position: IT Analyst (Client Kingfisher)
+        location: India
+        start_date: 2018-05
+        end_date: 2019-07
+        highlights:
+          - Installed and configured Microsoft SharePoint Server 2010/2013 via PowerShell; migrated SharePoint 2013 to Office 365.
+          - Managed hotfixes, updates and service packs; developed workflows in SharePoint Designer.
+
+      - company: Tata Consultancy Services
+        position: IT Analyst (Client KPMG)
+        location: India
+        start_date: 2012-05
+        end_date: 2018-04
+        highlights:
+          - Installed and configured SharePoint Server 2007/2013; migrated SharePoint 2007 to 2013.
+          - Created deployment strategies and run books; monitored services and performance reports; tested applications.
+
+    Awards:
+      - title: Kansas NSF EPSCoR First Award (PI)
+        date: 2026-05
+        awarder: Kansas NSF EPSCoR
+      - title: Auburn University Outstanding Doctoral Student Award
+        date: 2024-04
+        awarder: Auburn University
+      - title: 100+ Women Strong Outstanding Departmental Annual Graduate Award
+        date: 2023-10
+        awarder: Auburn University
+      - title: Hunger Free Kansas Mass Action Grant
+        date: 2025-06
+        awarder: Kansas Leadership Center
+        summary: Leveraging AI for Food System Data Acquisition and Inquiry
+      - title: Multidisciplinary Research Project Award
+        date: 2025-11
+        awarder: Wichita State University
+        summary: Food System Data Acquisition to Support Real-Time Food Navigation using Large Language Models
+
+    Skills:
+      - name: Languages
+        icon: fa-solid fa-code
+        keywords: "Python, C, C++, Java, R, LaTeX"
+      - name: Libraries and Frameworks
+        icon: fa-solid fa-hashtag
+        keywords: "PyTorch, TensorFlow, scikit-learn, Keras, NumPy"
+
+    Interests:
+      - name: Research
+        icon: fa-solid fa-tag
+        keywords: "Natural Language Processing, Generative AI, Information Retrieval, Intelligent Agents, Artificial Intelligence, Deep Learning"
